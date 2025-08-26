@@ -5,6 +5,7 @@
     "margin-right": 10,
     "height" : 28,
     "modules-left": [
+      "custom/launcher",
       "hyprland/workspaces",
       "hyprland/language",
       "hyprland/window"
@@ -38,7 +39,17 @@
       "persistent-workspaces": {
         "*": 4, // 5 workspaces by default on every monitor
         "HDMI-A-1": 3 // but only three on HDMI-A-1
-      },
+      }
+    },
+    "custom/launcher": {
+      "format": "apps",
+      "on-click": "rofi -show drun",
+      "tooltip": false
+    },
+    "wlr/taskbar": {
+      "format": "{icon}",
+      "icon-size": 14,
+      "on-click": "activate"
     },
     "clock": {
       "tooltip-format": "<big>{:%Y %B}</big>\n<tt><small>{calendar}</small></tt>",
@@ -91,5 +102,5 @@
         "default": ["", "", ""]
       },
       "on-click": "pavucontrol"
-    },
+    }
 }
